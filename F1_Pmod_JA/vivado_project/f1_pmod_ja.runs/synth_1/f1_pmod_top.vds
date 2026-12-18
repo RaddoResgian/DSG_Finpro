@@ -1,0 +1,338 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 30-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 18 16:58:51 2026
+# Process ID         : 33488
+# Current directory  : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/synth_1
+# Command line       : vivado.exe -log f1_pmod_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source f1_pmod_top.tcl
+# Log file           : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/synth_1/f1_pmod_top.vds
+# Journal file       : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-RLL055B
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3379 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33777 MB
+# Swap memory        : 6979 MB
+# Total Virtual      : 40756 MB
+# Available Virtual  : 14256 MB
+#-----------------------------------------------------------
+source f1_pmod_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 583.875 ; gain = 268.289
+Command: synth_design -top f1_pmod_top -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22404
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1365.668 ; gain = 576.180
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'f1_pmod_top' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/f1_pmod_top.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'keypad_scan' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/keypad_scan.vhd:15]
+	Parameter SLOT_CYCLES bound to: 12500 - type: integer 
+	Parameter RELEASE_FRAMES bound to: 25 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'keypad_scan' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/keypad_scan.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'random_lfsr' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/random_lfsr.vhd:6]
+INFO: [Synth 8-256] done synthesizing module 'random_lfsr' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/random_lfsr.vhd:6]
+INFO: [Synth 8-638] synthesizing module 'race_game' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/race_game.vhd:25]
+	Parameter CYCLES_PER_MS bound to: 125000 - type: integer 
+	Parameter READY_MS bound to: 500 - type: integer 
+	Parameter LIGHT_MS bound to: 1000 - type: integer 
+	Parameter MIN_WAIT_MS bound to: 1500 - type: integer 
+	Parameter MAX_WAIT_MS bound to: 4000 - type: integer 
+	Parameter LIMIT_MS bound to: 5000 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'reaction_timer' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/reaction_timer.vhd:8]
+	Parameter CYCLES_PER_MS bound to: 125000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reaction_timer' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/reaction_timer.vhd:8]
+INFO: [Synth 8-638] synthesizing module 'race_history' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/race_history.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'race_history' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/race_history.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'race_game' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/race_game.vhd:25]
+INFO: [Synth 8-638] synthesizing module 'display_text' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/display_text.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'display_text' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/display_text.vhd:13]
+INFO: [Synth 8-638] synthesizing module 'pmod_clp' [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/pmod_clp.vhd:13]
+	Parameter CYCLES_PER_US bound to: 125 - type: integer 
+	Parameter POWER_US bound to: 50000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'pmod_clp' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/pmod_clp.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'f1_pmod_top' (0#1) [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/rtl/f1_pmod_top.vhd:18]
+WARNING: [Synth 8-3917] design f1_pmod_top has port rgb_g driven by constant 0
+WARNING: [Synth 8-3917] design f1_pmod_top has port rgb_b driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1497.160 ; gain = 707.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1497.160 ; gain = 707.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1497.160 ; gain = 707.672
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 1497.160 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.srcs/constrs_1/new/Timer.xdc]
+Finished Parsing XDC File [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.srcs/constrs_1/new/Timer.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.srcs/constrs_1/new/Timer.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/f1_pmod_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/f1_pmod_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Users/dell/Downloads/zybo_z7_10.xdc]
+Finished Parsing XDC File [C:/Users/dell/Downloads/zybo_z7_10.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/dell/Downloads/zybo_z7_10.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/f1_pmod_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/f1_pmod_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1561.898 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 1564.523 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1564.523 ; gain = 775.035
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1564.523 ; gain = 775.035
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1564.523 ; gain = 775.035
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'pmod_clp'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 powerup |                              000 |                              000
+               prep_byte |                              001 |                              001
+                  e_rise |                              010 |                              010
+                  e_fall |                              011 |                              011
+               hold_data |                              100 |                              100
+                wait_cmd |                              101 |                              101
+              next_frame |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'pmod_clp'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1564.523 ; gain = 775.035
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   17 Bit       Adders := 1     
+	   5 Input   16 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input   14 Bit       Adders := 2     
+	   2 Input   12 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
+	   5 Input    5 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   3 Input    5 Bit       Adders := 1     
+	   4 Input    5 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 5     
+	   5 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   4 Input      1 Bit         XORs := 1     
++---Registers : 
+	              128 Bit    Registers := 2     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 2     
+	               14 Bit    Registers := 7     
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 4     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 12    
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 6     
+	   5 Input  128 Bit        Muxes := 3     
+	   2 Input  127 Bit        Muxes := 1     
+	   5 Input  127 Bit        Muxes := 1     
+	   2 Input   17 Bit        Muxes := 4     
+	   5 Input   17 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 1     
+	   6 Input   16 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 24    
+	   4 Input   14 Bit        Muxes := 1     
+	   5 Input   14 Bit        Muxes := 4     
+	   2 Input   13 Bit        Muxes := 1     
+	   4 Input   13 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   6 Input    8 Bit        Muxes := 1     
+	   6 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 35    
+	   4 Input    4 Bit        Muxes := 26    
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 16    
+	   5 Input    3 Bit        Muxes := 9     
+	   4 Input    3 Bit        Muxes := 2     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 4     
+	   2 Input    1 Bit        Muxes := 38    
+	   3 Input    1 Bit        Muxes := 5     
+	   5 Input    1 Bit        Muxes := 14    
+	   4 Input    1 Bit        Muxes := 5     
+	  11 Input    1 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design f1_pmod_top has port rgb_g driven by constant 0
+WARNING: [Synth 8-3917] design f1_pmod_top has port rgb_b driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:23 ; elapsed = 00:01:30 . Memory (MB): peak = 2171.508 ; gain = 1382.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:30 ; elapsed = 00:01:37 . Memory (MB): peak = 2171.508 ; gain = 1382.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:59 ; elapsed = 00:02:07 . Memory (MB): peak = 2171.508 ; gain = 1382.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:03 ; elapsed = 00:02:11 . Memory (MB): peak = 2171.508 ; gain = 1382.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:14 ; elapsed = 00:02:23 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:14 ; elapsed = 00:02:23 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:14 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:14 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:15 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:15 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |   102|
+|3     |LUT1   |    42|
+|4     |LUT2   |   148|
+|5     |LUT3   |   182|
+|6     |LUT4   |   201|
+|7     |LUT5   |   340|
+|8     |LUT6   |   631|
+|9     |MUXF7  |    27|
+|10    |MUXF8  |     6|
+|11    |FDRE   |   465|
+|12    |FDSE   |    25|
+|13    |IBUF   |     6|
+|14    |OBUF   |    18|
+|15    |OBUFT  |     4|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:15 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:59 ; elapsed = 00:02:20 . Memory (MB): peak = 2177.375 ; gain = 1320.523
+Synthesis Optimization Complete : Time (s): cpu = 00:02:15 ; elapsed = 00:02:24 . Memory (MB): peak = 2177.375 ; gain = 1387.887
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2188.703 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 135 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2195.184 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 937f5ef9
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+35 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:24 ; elapsed = 00:02:37 . Memory (MB): peak = 2195.691 ; gain = 1611.816
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2195.691 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/synth_1/f1_pmod_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file f1_pmod_top_utilization_synth.rpt -pb f1_pmod_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 17:01:43 2026...

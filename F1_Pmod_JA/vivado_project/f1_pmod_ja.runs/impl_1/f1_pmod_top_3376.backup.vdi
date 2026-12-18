@@ -1,0 +1,1389 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 30-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 18 17:03:30 2026
+# Process ID         : 3376
+# Current directory  : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1
+# Command line       : vivado.exe -log f1_pmod_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source f1_pmod_top.tcl -notrace
+# Log file           : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top.vdi
+# Journal file       : C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-RLL055B
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3379 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33777 MB
+# Swap memory        : 6979 MB
+# Total Virtual      : 40756 MB
+# Available Virtual  : 14190 MB
+#-----------------------------------------------------------
+source f1_pmod_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 583.047 ; gain = 267.242
+Command: link_design -top f1_pmod_top -part xc7z010clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 807.801 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 135 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.srcs/constrs_1/new/Timer.xdc]
+Finished Parsing XDC File [C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.srcs/constrs_1/new/Timer.xdc]
+Parsing XDC File [C:/Users/dell/Downloads/zybo_z7_10.xdc]
+Finished Parsing XDC File [C:/Users/dell/Downloads/zybo_z7_10.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 945.172 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+7 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 949.215 ; gain = 366.168
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 965.492 ; gain = 16.277
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1513.879 ; gain = 548.387
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2015.180 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 2015.180 ; gain = 0.000
+Phase 1 Initialization | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2015.180 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 2015.184 ; gain = 0.004
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.132 . Memory (MB): peak = 2015.184 ; gain = 0.004
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.137 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Phase 2 Timer Update And Timing Data Collection | Checksum: 2288c767d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.138 . Memory (MB): peak = 2015.184 ; gain = 0.004
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 1 inverters resulting in an inversion of 10 pins
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 229ee197d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.214 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Retarget | Checksum: 229ee197d
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 1 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 215bbdf86
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.251 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Constant propagation | Checksum: 215bbdf86
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 5 Sweep | Checksum: 2337f309f
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.282 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Sweep | Checksum: 2337f309f
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 2337f309f
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.322 . Memory (MB): peak = 2015.184 ; gain = 0.004
+BUFG optimization | Checksum: 2337f309f
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 2337f309f
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.330 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Shift Register Optimization | Checksum: 2337f309f
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 2337f309f
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.341 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Post Processing Netlist | Checksum: 2337f309f
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.415 . Memory (MB): peak = 2015.184 ; gain = 0.004
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.440 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Phase 9 Finalization | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.441 . Memory (MB): peak = 2015.184 ; gain = 0.004
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               1  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.446 . Memory (MB): peak = 2015.184 ; gain = 0.004
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 2751eb31a
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+28 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2015.184 ; gain = 1065.969
+INFO: [Vivado 12-24828] Executing command : report_drc -file f1_pmod_top_drc_opted.rpt -pb f1_pmod_top_drc_opted.pb -rpx f1_pmod_top_drc_opted.rpx
+Command: report_drc -file f1_pmod_top_drc_opted.rpt -pb f1_pmod_top_drc_opted.pb -rpx f1_pmod_top_drc_opted.rpx
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.101 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 19171b5f6
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 12e9f9e95
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.358 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 181154878
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.951 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 181154878
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.962 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 181154878
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.979 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 227dc757c
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1551b6f09
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 1551b6f09
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 1e3d6f6f6
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:04 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 134216237
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 41 LUTNM shape to break, 32 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 10, two critical 31, total 41, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 52 nets or LUTs. Breaked 41 LUTs, combined 11 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |           41  |             11  |                    52  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |           41  |             11  |                    52  |           0  |           9  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 1d3ebf435
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:05 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 2.5 Global Place Phase2 | Checksum: 1f6027d58
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 2 Global Placement | Checksum: 1f6027d58
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 1b7d74b62
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1f878fcdf
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 296b9670f
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 2364669af
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 1d0935d0a
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 224f3a838
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:12 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 2165bc9b7
+
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:12 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 1cc5ceb61
+
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:12 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 2763dceed
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:20 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 2763dceed
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:20 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 2c827f4ae
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-15.076 | TNS=-457.497 |
+Phase 1 Physical Synthesis Initialization | Checksum: 298aa682a
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 2df52a244
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 2c827f4ae
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:20 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-12.730. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 2001e6d30
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: 2001e6d30
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 2001e6d30
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                2x2|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 2001e6d30
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4.3 Placer Reporting | Checksum: 2001e6d30
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 1a5fe0cb3
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Ending Placer Task | Checksum: 18b3930b2
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+70 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:43 ; elapsed = 00:00:39 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file f1_pmod_top_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.121 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file f1_pmod_top_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file f1_pmod_top_utilization_placed.rpt -pb f1_pmod_top_utilization_placed.pb
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.056 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.132 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.231 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_placed.dcp' has been generated.
+Command: phys_opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.556 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 1.00s |  WALL: 0.63s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.730 | TNS=-417.703 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1e2673265
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.280 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.730 | TNS=-417.703 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: 1e2673265
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.299 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.730 | TNS=-417.703 |
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[83]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/statuses[3][2]. Replicated 4 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/statuses[3][2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.695 | TNS=-417.143 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[3][2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/D[57]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[83]_i_1_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[83]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.680 | TNS=-417.074 |
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[82]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.626 | TNS=-416.876 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/D[57]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[83]_i_1_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.611 | TNS=-416.728 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.579 | TNS=-416.090 |
+INFO: [Physopt 32-702] Processed net lcd_i/data6[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/statuses[0][1]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/statuses[0][1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.532 | TNS=-415.178 |
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[91]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/D[64]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_1_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.522 | TNS=-414.743 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/times[0][1].  Re-placed instance game_i/history_i/t_reg[0][1]
+INFO: [Physopt 32-735] Processed net game_i/history_i/times[0][1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.518 | TNS=-413.111 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[89]_i_11_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_11_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_19_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.511 | TNS=-412.335 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.507 | TNS=-412.303 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_10_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_14_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.485 | TNS=-412.136 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[89]_i_6_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_6_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.478 | TNS=-412.073 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_b[82]_i_7_n_0.  Re-placed instance game_i/history_i/snap_b[82]_i_7
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.464 | TNS=-411.989 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_14_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.462 | TNS=-411.975 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[89]_i_13_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_13_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.453 | TNS=-411.912 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_23_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[8]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_32_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_46_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.447 | TNS=-411.553 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[82]_i_3_comp_2.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.429 | TNS=-411.444 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.424 | TNS=-411.409 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[91]_i_20_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[9]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_31_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_44_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.420 | TNS=-411.354 |
+INFO: [Physopt 32-81] Processed net game_i/history_i/statuses[0][0]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/statuses[0][0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.419 | TNS=-410.778 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[11]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_16_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_25_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.386 | TNS=-409.482 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[0][1]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/line_a[39]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[75]_i_1_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[75]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.366 | TNS=-409.343 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.353 | TNS=-409.241 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.306 | TNS=-408.912 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_b[89]_i_12_n_0.  Re-placed instance game_i/history_i/snap_b[89]_i_12_comp
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.298 | TNS=-408.856 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[12]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_15_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_24_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.294 | TNS=-408.585 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_b[89]_i_21_n_0.  Re-placed instance game_i/history_i/snap_b[89]_i_21_comp
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.290 | TNS=-408.557 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[9]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_31_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.273 | TNS=-407.983 |
+INFO: [Physopt 32-702] Processed net lcd_i/data7[2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/line_a[31]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[66]_i_1_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[66]_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.260 | TNS=-407.810 |
+INFO: [Physopt 32-702] Processed net lcd_i/data5[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/text_i/four_digits[1]1[0]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[80]_i_4_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[80]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.258 | TNS=-407.124 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[13]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[13]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_17_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.240 | TNS=-406.931 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_18_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[10]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.236 | TNS=-406.882 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[75]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_a[75]_i_4_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[75]_i_4_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[80]_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.233 | TNS=-406.842 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.218 | TNS=-406.737 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[8]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_32_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.217 | TNS=-405.961 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/text_i/four_digits[1]3[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.201 | TNS=-405.378 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/snap_a[81]_i_6_n_0. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.188 | TNS=-404.857 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[13]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_17_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.171 | TNS=-404.630 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[7]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[82]_i_12_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.138 | TNS=-404.399 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[9]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_31_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.137 | TNS=-404.268 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_a[74]_i_3_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[74]_i_3_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[74]_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.137 | TNS=-404.256 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.133 | TNS=-403.900 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[4]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/text_i/four_digits[1]3[6]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/text_i/four_digits[1]3[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.127 | TNS=-403.030 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[11]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_16_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.122 | TNS=-402.756 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg_time0__198_carry__2_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.098 | TNS=-402.372 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__2_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__3_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0.  Re-placed instance game_i/history_i/avg_time0__92_carry__2_i_11
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.075 | TNS=-401.002 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/text_i/four_digits[1]3[6]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_13_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.045 | TNS=-400.399 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_a[74]_i_19_n_0.  Re-placed instance game_i/history_i/snap_a[74]_i_19
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[74]_i_19_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.008 | TNS=-400.169 |
+INFO: [Physopt 32-81] Processed net game_i/history_i/statuses[4][2]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/statuses[4][2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.007 | TNS=-400.143 |
+INFO: [Physopt 32-134] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/data1[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__0_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/sum0__44_carry__0_i_7_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/sum0__44_carry__0_i_7_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/sum0__44_carry__0_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.006 | TNS=-400.101 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-601] Processed net game_i/history_i/text_i/four_digits[1]3[7]. Net driver game_i/history_i/snap_a[81]_i_17 was replaced.
+INFO: [Physopt 32-735] Processed net game_i/history_i/text_i/four_digits[1]3[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-12.004 | TNS=-400.172 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/data1[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry__0_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/p_2_in. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/D[56]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk_IBUF. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[82]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[3][2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.999 | TNS=-399.920 |
+INFO: [Physopt 32-702] Processed net lcd_i/data6[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[0][1]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[75]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[4]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/text_i/four_digits[1]3[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.993 | TNS=-399.896 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/best1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/i__carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/i__carry_i_13__0_n_0.  Re-placed instance game_i/history_i/i__carry_i_13__0
+INFO: [Physopt 32-735] Processed net game_i/history_i/i__carry_i_13__0_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.980 | TNS=-399.624 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[88]_i_5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.980 | TNS=-399.624 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.976 | TNS=-399.540 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/i__carry_i_6__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/i__carry_i_11_n_0.  Re-placed instance game_i/history_i/i__carry_i_11
+INFO: [Physopt 32-735] Processed net game_i/history_i/i__carry_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.971 | TNS=-399.460 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/i__carry_i_11_n_0.  Re-placed instance game_i/history_i/i__carry_i_11
+INFO: [Physopt 32-735] Processed net game_i/history_i/i__carry_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.959 | TNS=-399.268 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[10]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_28_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__2_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__3_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/data1[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry__0_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/p_2_in. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/D[56]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk_IBUF. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.959 | TNS=-399.268 |
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 3 Critical Path Optimization | Checksum: 284f3962d
+
+Time (s): cpu = 00:00:38 ; elapsed = 00:00:23 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.959 | TNS=-399.268 |
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[82]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[3][2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.959 | TNS=-399.223 |
+INFO: [Physopt 32-702] Processed net lcd_i/data6[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[0][1]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[75]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[4]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/best[8]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/best[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.957 | TNS=-399.227 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.953 | TNS=-399.123 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[8]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[74]_i_15_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.945 | TNS=-398.930 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_10_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/snap_b[82]_i_10_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[82]_i_10_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.928 | TNS=-398.440 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/text_i/four_digits[1]1[2]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[83]_i_7_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.924 | TNS=-398.244 |
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_a[81]_i_6_n_0_repN.  Re-placed instance game_i/history_i/snap_a[81]_i_6_replica
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_6_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.910 | TNS=-398.216 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.906 | TNS=-398.160 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_16_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net game_i/history_i/snap_b[89]_i_22_n_0. Rewiring did not optimize the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 20 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_22_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.896 | TNS=-398.020 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[81]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.896 | TNS=-397.485 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_17_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_23_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.882 | TNS=-396.821 |
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[83]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net game_i/history_i/statuses[4][2]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net game_i/history_i/statuses[4][2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.875 | TNS=-396.807 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[4][2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[83]_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.875 | TNS=-396.692 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/best[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.869 | TNS=-396.282 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[81]_i_18_n_0_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[11]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_21_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.868 | TNS=-396.147 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/text_i/four_digits[1]3[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.864 | TNS=-396.103 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[8]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[74]_i_15_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.847 | TNS=-395.894 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN.  Re-placed instance game_i/history_i/snap_a[58]_i_5_replica
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.844 | TNS=-395.684 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[91]_i_20_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[10]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[10]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_18_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[89]_i_28_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.823 | TNS=-394.984 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[12]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_22_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.794 | TNS=-394.485 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.789 | TNS=-394.246 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[6]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[6]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[82]_i_14_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[82]_i_22_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.786 | TNS=-394.201 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[8]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[91]_i_32_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.776 | TNS=-393.592 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/best[13]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.751 | TNS=-393.317 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[9]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_19_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.751 | TNS=-392.972 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[10]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN.  Re-placed instance game_i/history_i/snap_a[58]_i_5_replica
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.748 | TNS=-392.885 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/best[13]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[13]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_20_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.741 | TNS=-392.819 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[11]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_21_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.735 | TNS=-392.294 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[11]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_16_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.726 | TNS=-392.105 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[10]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_18_comp_2.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.712 | TNS=-391.995 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.708 | TNS=-391.913 |
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[12]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_15_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.698 | TNS=-391.276 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[10]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_23_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0_repN. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.684 | TNS=-390.773 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[91]_i_18_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.650 | TNS=-389.475 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[9]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_19_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.613 | TNS=-388.424 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[13]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_20_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.598 | TNS=-388.290 |
+INFO: [Physopt 32-710] Processed net game_i/history_i/best[12]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_a[81]_i_22_comp_1.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_a[58]_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.589 | TNS=-386.417 |
+INFO: [Common 17-14] Message 'Physopt 32-619' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Physopt 32-710] Processed net game_i/history_i/avg[10]. Critical path length was reduced through logic transformation on cell game_i/history_i/snap_b[89]_i_18_comp_3.
+INFO: [Physopt 32-735] Processed net game_i/history_i/snap_b[66]_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/avg[7].  Re-placed instance game_i/history_i/snap_b[82]_i_12_comp
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__2_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__3_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-134] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Rewiring did not optimize the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/data1[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-710] Processed net game_i/history_i/sum0__44_carry__1_i_7_n_0. Critical path length was reduced through logic transformation on cell game_i/history_i/sum0__44_carry__1_i_7_comp.
+INFO: [Physopt 32-735] Processed net game_i/history_i/sum0__44_carry__1_i_3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry__0_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/p_2_in. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/D[56]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk_IBUF. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net lcd_i/snap_b[82]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[3][2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[88]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[91]_i_20_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-735] Processed net game_i/history_i/avg[11]. Optimization improves timing on the net.
+INFO: [Common 17-14] Message 'Physopt 32-735' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Physopt 32-702] Processed net lcd_i/data6[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/statuses[0][1]_repN. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[75]_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]1[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/text_i/four_digits[1]3[4]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_a[74]_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net game_i/history_i/text_i/four_digits[1]3[7].  Re-placed instance game_i/history_i/snap_a[81]_i_17
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_10_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[82]_i_17_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 21 pins.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[89]_i_21_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/snap_b[66]_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__198_carry__2_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__2_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__153_carry__1_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__3_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0__92_carry__2_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/avg_time0_carry__2_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/data1[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__44_carry__1_i_4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry__0_n_4. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/sum0__0_carry_i_3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/p_2_in. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net game_i/history_i/D[56]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk_IBUF. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net sysclk. Optimizations did not improve timing on the net.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4 Critical Path Optimization | Checksum: 1f18ad39d
+
+Time (s): cpu = 00:01:15 ; elapsed = 00:00:46 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-11.442 | TNS=-382.535 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          1.288  |         35.168  |           12  |              0  |                   104  |           0  |           2  |  00:00:46  |
+|  Total          |          1.288  |         35.168  |           12  |              0  |                   104  |           0  |           3  |  00:00:46  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Ending Physical Synthesis Task | Checksum: 2026efe2d
+
+Time (s): cpu = 00:01:15 ; elapsed = 00:00:46 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+602 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:01:16 ; elapsed = 00:00:47 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.137 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.215 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7z010'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 771fec29 ConstDB: 0 ShapeSum: 3eb51e36 RouteDB: 6998572b
+Post Restoration Checksum: NetGraph: 47f9e0ed | NumContArr: 587179a8 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 225bd4fcf
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 225bd4fcf
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 225bd4fcf
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 2015.184 ; gain = 0.000
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 18e8f124f
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:17 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-11.013| TNS=-367.461| WHS=-0.130 | THS=-3.783 |
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 205ecc174
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:17 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 1736
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 1736
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 205ecc174
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:18 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 205ecc174
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:18 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 1eca5d46c
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:18 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 4 Initial Routing | Checksum: 1eca5d46c
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:18 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Route 35-580] Design has 1 pins with tight setup and hold constraints.
+
+The top 5 pins with tight setup and hold constraints:
+
++====================+===================+========================+
+| Launch Setup Clock | Launch Hold Clock | Pin                    |
++====================+===================+========================+
+| sys_clk            | sys_clk           | game_i/st_reg[1]_rep/D |
++--------------------+-------------------+------------------------+
+
+File with complete list of pins: tight_setup_hold_pins.txt
+
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 889
+ Number of Nodes with overlaps = 508
+ Number of Nodes with overlaps = 300
+ Number of Nodes with overlaps = 140
+ Number of Nodes with overlaps = 65
+ Number of Nodes with overlaps = 27
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-13.918| TNS=-537.997| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 253809824
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:26 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 664
+ Number of Nodes with overlaps = 305
+ Number of Nodes with overlaps = 141
+ Number of Nodes with overlaps = 59
+ Number of Nodes with overlaps = 23
+ Number of Nodes with overlaps = 10
+ Number of Nodes with overlaps = 11
+ Number of Nodes with overlaps = 14
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 3
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-14.493| TNS=-545.718| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 34437d75b
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:35 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 5 Rip-up And Reroute | Checksum: 34437d75b
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:35 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 328b8655a
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:35 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-13.768| TNS=-521.911| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 26cdc47c5
+
+Time (s): cpu = 00:00:47 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 26cdc47c5
+
+Time (s): cpu = 00:00:47 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 6 Delay and Skew Optimization | Checksum: 26cdc47c5
+
+Time (s): cpu = 00:00:47 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-13.748| TNS=-475.785| WHS=0.108  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 32f1d86f4
+
+Time (s): cpu = 00:00:47 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Phase 7 Post Hold Fix | Checksum: 32f1d86f4
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 1.25211 %
+  Global Horizontal Routing Utilization  = 1.51195 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 1x1 Area, Max Cong = 38.7387%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 50.4505%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 54.4118%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 55.8824%, No Congested Regions.
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+
+Phase 8 Route finalize | Checksum: 32f1d86f4
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 32f1d86f4
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 372372e77
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 372372e77
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-13.748| TNS=-475.785| WHS=0.108  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 372372e77
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Total Elapsed time in route_design: 36.224 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 154f4ab59
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 154f4ab59
+
+Time (s): cpu = 00:00:48 ; elapsed = 00:00:36 . Memory (MB): peak = 2015.184 ; gain = 0.000
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+618 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:48 ; elapsed = 00:00:37 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_drc -file f1_pmod_top_drc_routed.rpt -pb f1_pmod_top_drc_routed.pb -rpx f1_pmod_top_drc_routed.rpx
+Command: report_drc -file f1_pmod_top_drc_routed.rpt -pb f1_pmod_top_drc_routed.pb -rpx f1_pmod_top_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_drc_routed.rpt.
+report_drc completed successfully
+INFO: [Vivado 12-24828] Executing command : report_methodology -file f1_pmod_top_methodology_drc_routed.rpt -pb f1_pmod_top_methodology_drc_routed.pb -rpx f1_pmod_top_methodology_drc_routed.rpx
+Command: report_methodology -file f1_pmod_top_methodology_drc_routed.rpt -pb f1_pmod_top_methodology_drc_routed.pb -rpx f1_pmod_top_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_methodology_drc_routed.rpt.
+report_methodology completed successfully
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file f1_pmod_top_timing_summary_routed.rpt -pb f1_pmod_top_timing_summary_routed.pb -rpx f1_pmod_top_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file f1_pmod_top_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file f1_pmod_top_route_status.rpt -pb f1_pmod_top_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file f1_pmod_top_power_routed.rpt -pb f1_pmod_top_power_summary_routed.pb -rpx f1_pmod_top_power_routed.rpx
+Command: report_power -file f1_pmod_top_power_routed.rpt -pb f1_pmod_top_power_summary_routed.pb -rpx f1_pmod_top_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+635 Infos, 1 Warnings, 1 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file f1_pmod_top_clock_utilization_routed.rpt
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file f1_pmod_top_bus_skew_routed.rpt -pb f1_pmod_top_bus_skew_routed.pb -rpx f1_pmod_top_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+generate_parallel_reports: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.089 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.116 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 2015.184 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.250 . Memory (MB): peak = 2015.184 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/dell/Desktop/DSG Finpro/F1_Pmod_JA/vivado_project/f1_pmod_ja.runs/impl_1/f1_pmod_top_routed.dcp' has been generated.
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 17:06:27 2026...

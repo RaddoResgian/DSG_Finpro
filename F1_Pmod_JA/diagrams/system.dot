@@ -1,0 +1,20 @@
+digraph System {
+ graph [rankdir=LR,bgcolor="#ffffff",pad=.28,nodesep=.42,ranksep=.55,label="F1 REACTION | ZYBO Z7-10 + PMOD MODULES",labelloc=t,fontname="DejaVu Sans",fontsize=21];
+ node [shape=box,style="rounded,filled",fillcolor="#f1f5f9",color="#475569",fontname="DejaVu Sans",fontsize=12,margin=".18,.13"];
+ edge [color="#475569",fontname="DejaVu Sans",fontsize=10];
+ k[label="Pmod KYPD\n4 × 4 keypad\nJA",fillcolor="#e1ecfd"];
+ subgraph cluster_fpga {
+ label="FPGA fabric (125 MHz)"; color="#94a3b8"; style=rounded;
+ scanner[label="keypad_scan\nColumn scan + release lock"];
+ rng[label="random_lfsr\nPseudo-random delay"];
+ game[label="race_game\nFSM and reaction rules",fillcolor="#ffe0e2",color="#bb2038"];
+ timer[label="reaction_timer\n125,000 cycles per ms"];
+ hist[label="race_history\nLast 5 attempts\nBest + average"];
+ fmt[label="display_text\nMode / result / rating"];
+ lcd[label="pmod_clp\n8-bit write-only driver"];
+ scanner->game; rng->game; game->timer[label="enable"]; timer->game[label="elapsed"]; game->hist; hist->fmt; game->fmt; fmt->lcd;
+ }
+ lights[label="4 green LEDs + RGB red\nLED0–3, LED6_R",fillcolor="#fee2e2"];
+ display[label="Pmod CLP 16 × 2\nJ1 → JD: DB0–DB7\nJ2 → JE: RS/RW/E",fillcolor="#e4f4dc"];
+ k->scanner[label="rows"]; scanner->k[label="columns"]; game->lights; lcd->display;
+}
